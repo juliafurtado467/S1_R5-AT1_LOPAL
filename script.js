@@ -1,10 +1,6 @@
-let mensagem = "";
+let soma = 0; // variável para armazenar a soma dos números
 
-for (let i = 10; i >= 1; i--) {
-
-    // mensagem = "10 9 8 7 6 5 4 3 2 1";
-    mensagem = `${mensagem} ${i}`;
-
+for (let i = 1; i <= 10; i++) {
+    soma += i; // soma o valor atual de i à variável soma
 }
-
-alert (mensagem);
+alert(soma);
