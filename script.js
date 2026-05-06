@@ -1,6 +1,13 @@
-let soma = 0; // variável para armazenar a soma dos números
+let numero = Number(prompt("Digite um número:"));
 
-for (let i = 1; i <= 10; i++) {
-    soma += i; // soma o valor atual de i à variável soma
+if (isNaN(numero)) {
+    alert("insira um número válido!");
+} else {
+    let mensagem = `Tabuada do ${numero}:   `;
+    
+    for (let i = 1; i <= 10; i++) {
+        mensagem += `${numero} x ${i} = ${numero * i} | `;
+    }
+    
+    alert(mensagem);
 }
-alert(soma);
